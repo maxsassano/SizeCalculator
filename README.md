@@ -9,7 +9,7 @@
 App Android per calcolare la taglia di **reggiseno, maglie, vestiti, pantaloni, scarpe e bambini**. Funziona completamente offline, con conversioni internazionali IT/EU/UK/US e sistema SMART.
 
 [![Android](https://img.shields.io/badge/Android-7.0%2B-green)](https://www.android.com)
-[![Version](https://img.shields.io/badge/version-1.0-yellow)](https://github.com/maxsassano/SizeCalculator/releases)
+[![Version](https://img.shields.io/badge/version-1.2-yellow)](https://github.com/maxsassano/SizeCalculator/releases)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 
 ---
@@ -40,7 +40,7 @@ App Android per calcolare la taglia di **reggiseno, maglie, vestiti, pantaloni, 
 ![Scarpe](Screen/shoesit.png)
 ![Bambini](Screen/kidsit.png)
 
-![Convertitore](Screen/settingsit.png)
+![Impostazioni](Screen/settingsit.png)
 ![Convertitore](Screen/converterit.png)
 ![Tabelle](Screen/tablesit.png)
 ![Guida](Screen/guideit.png)
@@ -128,13 +128,19 @@ Istruzioni passo-passo con immagini per prendere le misure correttamente.
 
 - ✅ Nessuna registrazione richiesta
 - ✅ Nessun dato personale raccolto
-- ✅ Nessuna connessione internet
+- ✅ Nessuna connessione internet (il link PayPal si apre nel browser solo se lo tocchi tu)
 - ✅ Tutti i calcoli avvengono sul tuo telefono
 - ✅ Zero pubblicità
 
 ---
 
 ## 📋 Changelog
+
+### v1.2 — 24 dicembre 2026
+- ⚡ App ottimizzata (R8): più leggera e con avvio più rapido
+- 🛡️ Runtime .NET stabile per Android (al posto di quello sperimentale)
+- ☕ Promemoria "Sostieni lo sviluppo" all'avvio (al massimo una volta al giorno, mai più dopo aver aperto PayPal)
+- 🔧 Correzioni minori
 
 ### v1.0 — 7 ottobre 2026
 - ✨ Prima release pubblica
@@ -172,7 +178,7 @@ Ogni contributo aiuta a mantenere il progetto attivo e senza pubblicità. Grazie
 ---
 
 <p align="center">
-  <b>Size Calculator v1.0</b><br>
+  <b>Size Calculator v1.2</b><br>
   © 2026 Massimo Sassano<br>
   Made with ❤️ in Italia
 </p>
@@ -185,7 +191,7 @@ Ogni contributo aiuta a mantenere il progetto attivo e senza pubblicità. Grazie
 Android app to calculate sizes for **bras, tops, dresses, pants, shoes and kids**. Works completely offline, with international conversions IT/EU/UK/US and SMART system.
 
 [![Android](https://img.shields.io/badge/Android-7.0%2B-green)](https://www.android.com)
-[![Version](https://img.shields.io/badge/version-1.0-yellow)](https://github.com/maxsassano/SizeCalculator/releases)
+[![Version](https://img.shields.io/badge/version-1.2-yellow)](https://github.com/maxsassano/SizeCalculator/releases)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 
 ---
@@ -216,7 +222,7 @@ Android app to calculate sizes for **bras, tops, dresses, pants, shoes and kids*
 ![Shoes](Screen/shoes.png)
 ![Kids](Screen/kids.png)
 
-![Convertitore](Screen/settings.png)
+![Settings](Screen/settings.png)
 ![Converter](Screen/converter.png)
 ![Charts](Screen/tables.png)
 ![Guide](Screen/guide.png)
@@ -304,13 +310,19 @@ Step-by-step instructions with images to take measurements correctly.
 
 - ✅ No registration required
 - ✅ No personal data collected
-- ✅ No internet connection
+- ✅ No internet connection (the PayPal link opens in the browser only if you tap it)
 - ✅ All calculations happen on your phone
 - ✅ Zero ads
 
 ---
 
 ## 📋 Changelog
+
+### v1.2 — December 24, 2026
+- ⚡ Optimized app (R8): lighter and faster startup
+- 🛡️ Stable .NET runtime for Android (instead of the experimental one)
+- ☕ "Support development" reminder at startup (at most once a day, never again after opening PayPal)
+- 🔧 Minor fixes
 
 ### v1.0 — October 7, 2026
 - ✨ First public release
@@ -348,11 +360,7 @@ Every contribution helps keep the project alive and ad-free. Thank you! 🙏
 ---
 
 <p align="center">
-  <b>Size Calculator v1.0</b><br>
+  <b>Size Calculator v1.2</b><br>
   © 2026 Massimo Sassano<br>
   Made with ❤️ in Italy
 </p>
-```
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
